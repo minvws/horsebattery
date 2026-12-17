@@ -1,0 +1,49 @@
+publiccodeYmlVersion: "0.8"
+name: HorseBattery Password Generator
+url: https://github.com/minvws/horsebattery
+softwareType: library
+developmentStatus: stable
+
+platforms:
+  - web
+
+categories:
+  - it-security
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: HorseBattery Password Generator
+    shortDescription: >-
+      PHP password generator that creates passphrases from a word list, inspired
+      by XKCD comic 936.
+    longDescription: |
+      HorseBattery is a PHP password generator based on XKCD comic 936. It
+      generates passphrases by picking a given number of random words from a
+      word list and joining them, each word starting with a capital letter. A
+      Dutch word list is included by default; a custom word list of at least
+      9000 words can be passed to the generator, as well as an optional
+      separator between the words.
+    documentation: https://github.com/minvws/horsebattery#readme
+    features:
+      - Passphrase generation from random words
+      - Default Dutch word list
+      - Custom word lists
+      - Configurable number of words and separator
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
